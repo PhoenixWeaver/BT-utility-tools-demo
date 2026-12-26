@@ -1,7 +1,5 @@
 # 🤖 HRSupport AI Agent — Enterprise HR Assistant
 
-**[Portfolio Demo | Job Application Illustration]**
-
 An enterprise-grade conversational AI agent built with **Microsoft Copilot Studio**, **Power Automate**, and **Microsoft Dataverse**, designed to automate employee HR inquiries around company policies, benefits, and leave balances. Deployed to **Microsoft Teams** with strict AI grounding, multilingual support, and human-in-the-loop guardrails.
 
 > **Role:** AI Agent Developer & Conversational AI Designer  
