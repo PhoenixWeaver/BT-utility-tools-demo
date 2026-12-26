@@ -15,11 +15,9 @@ This project demonstrates end-to-end development, governance, and deployment of 
 
 ### Live Deployment & Demo
 
-* **Contoso Environment (Microsoft Teams):** [Open HRSupport Agent in Teams](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fapp%2F%3FtitleId%3DT_fbf0ac19-ba77-e095-26c4-aed6c35834f3&type=app&deeplinkId=f1429524-5646-4841-bf86-86c447eb9328&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true)
+* **Contoso Environment (Microsoft Teams):** [Open HRSupport Agent in Teams](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fapp%2F%3FtitleId%3DT_fbf0ac19-ba77-e095-26c4-aed6c35834f3&type=app&deeplinkId=f1429524-5646-4841-bf86&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true)
 
-<!-- * **Training Environment (Microsoft Teams):** [Open Training Agent in Teams](https://teams.microsoft.com/dl/launcher/launcher.html?url=%2F_%23%2Fl%2Fapp%2F%3FtitleId%3DT_bae4c987-66a4-b4b5-111a-3e25a7e4b536&type=app&deeplinkId=3a3842f1-82b4-483f-90ba-b6640eac374c&directDl=true&msLaunch=true&enableMobilePage=true&suppressPrompt=true) -->
-
-> *Note: Accessing the live Teams links requires appropriate tenant/guest permissions within the Contoso or Training Microsoft Entra environments.*
+> *Note: Accessing the live Teams links requires appropriate tenant/guest permissions within the Contoso Entra environments.*
 
 ---
 
