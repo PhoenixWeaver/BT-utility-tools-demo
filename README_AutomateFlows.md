@@ -4,6 +4,8 @@
 
 A comprehensive case management and workflow automation solution built to streamline customer service operations across multiple request types, countries, languages, and processing teams. Replaces manual email-based triage with a centralized, automated workflow platform.
 
+> **Note (Sanitized Reference Architecture):** This documentation describes general Power Automate workflow patterns from an enterprise logistics operations context. Internal tenant URLs, proprietary identifiers, and production UI screenshots have been omitted to comply with data-protection and confidentiality standards.
+
 ---
 
 ## 💡 Why This Was Built
@@ -44,8 +46,8 @@ Handles a wide range of operational request types through a single unified platf
 - Picked / Closed Cases
 - Other operational exceptions
 
-![Multi-Case Workflow](images/Automate_multiCases.png)
-*Switch/Condition routing — each request type follows its own processing path.*
+![Synthetic Microsoft Lists table with dummy case IDs, placeholder origin/destination codes, and simulated workflow statuses](images/Automate_multiCases.png)
+*Simulated queue view with synthetic test data; no personal data or internal tenant artifacts. Switch/Condition routing — each request type follows its own processing path.*
 
 ### 2. Dynamic Case Routing
 
@@ -59,8 +61,8 @@ No manual triage needed — cases land with the right agent or team immediately.
 
 ### 3. Multi-Agent Workload Distribution
 
-![Multi-Agent Assignment](images/Automate_multiAgents.png)
-*Automated workload distribution — cases routed to agents, specialists, or ops teams based on predefined rules.*
+![Synthetic Microsoft Lists queue view showing placeholder request types, dummy IDs, and simulated routing statuses](images/Automate_multiAgents.png)
+*Synthetic mockup using placeholder IDs, dummy contacts, and simulated statuses; no real PII, customer records, or internal tenant URLs. Cases are routed to agents, specialists, or ops teams based on predefined rules.*
 
 - Assigns cases to the appropriate agent, specialist, or operational team
 - Supports round-robin or rule-based distribution
@@ -112,8 +114,8 @@ A dedicated sub-flow solving a specific high-volume pain point:
 
 **Techniques used:** `split()`, `trim()`, `toLower()`, `union()`, `join()`, Filter Array, Create HTML Table, O365 Outlook connector.
 
-![Multi-Flow Architecture](images/Automate_multiFlows.png)
-*Flow architecture — multiple sub-flows handling different stages of the case lifecycle.*
+![Sanitized workflow diagram pairing a simulated records table with a Power Automate switch-routing tree](images/Automate_multiFlows.png)
+*Sanitized reference architecture using mock payloads for GDPR and NDA compliance — multiple sub-flows handling different stages of the case lifecycle.*
 
 ---
 
@@ -171,4 +173,4 @@ Case Closed → Completion Record Updated
 
 ---
 
-*Built for FedEx Vietnam customer experience operations — designed to scale across request types, teams, and languages.*
+*Sanitized reference architecture based on enterprise logistics customer experience operations — designed to scale across request types, teams, and languages.*
